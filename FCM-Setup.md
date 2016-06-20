@@ -1,4 +1,4 @@
-Rover uses <a href="https://firebase.google.com/docs/cloud-messaging/">Firebase Cloud Messaging</a> (FCM) to deliver notifications on Android. FCM is the next [iteration and replacement](https://developers.google.com/cloud-messaging/faq) for GCM (Google Cloud Messaging). 
+Rover uses [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging/) (FCM) to deliver notifications on Android. FCM is the next [iteration and replacement](https://developers.google.com/cloud-messaging/faq) for GCM (Google Cloud Messaging). 
 
 # Get your Server Key from Google
 
