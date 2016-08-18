@@ -16,7 +16,6 @@ In order for Rover to register your beacons you must have a Google project to re
 # Register the beacons with Rover
 
 1. In the [Rover Settings app](https://app.rover.io/settings/) click on Google Proximity API.
-![](https://www.rover.io/assets/img/wiki/proximityapi.jpg)
 2. If you are logged into multiple Google accounts, please choose the account which has the project you wish to register the beacons to.
 ![](https://www.rover.io/assets/img/wiki/selectaccount.jpg)
 3. Give Rover the permissions to view your Google Cloud Projects, and view and modify your beacons
