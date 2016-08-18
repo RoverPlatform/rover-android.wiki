@@ -1,4 +1,4 @@
-Rover REQUIRES the use of the [Google Proximity API](https://developers.google.com/beacons/proximity/guides) to detect beacons on Android. This guide will walk you through the process of registering your beacons with Google so Android devices can detect them in the most stable and battery-efficient way possible. 
+Rover **requires** the use of the [Google Proximity API](https://developers.google.com/beacons/proximity/guides) to detect beacons on Android. This guide will walk you through the process of registering your beacons with Google so Android devices can detect them in the most stable and battery-efficient way possible. 
 
 This guide assumes you have already added beacons to your Rover Proximity App. If you haven't yet, you can learn more on our [getting started guide](https://www.rover.io/getting-started/)
 
@@ -16,6 +16,7 @@ In order for Rover to register your beacons you must have a Google project to re
 # Register the beacons with Rover
 
 1. In the [Rover Settings app](https://app.rover.io/settings/) click on Google Proximity API.
+![](https://www.rover.io/assets/img/wiki/proximityapi.jpg)
 2. If you are logged into multiple Google accounts, please choose the account which has the project you wish to register the beacons to.
 ![](https://www.rover.io/assets/img/wiki/selectaccount.jpg)
 3. Give Rover the permissions to view your Google Cloud Projects, and view and modify your beacons
@@ -24,5 +25,7 @@ In order for Rover to register your beacons you must have a Google project to re
 ![](https://www.rover.io/assets/img/wiki/confirmproject.jpg)
 5. If you have confirmed this is the correct project, click 'Select Project'.  If done correctly, you will receive a confirmation message indicating how many beacons were registered.
 ![](https://www.rover.io/assets/img/wiki/success.jpg)
+6. To double check, open the [Rover Proximity app](https://app.rover.io/proximity/) You should now see checkmarks if the beacon has been successfully registered with Google.
+![](https://www.rover.io/assets/img/wiki/proximity-google.jpg)
 
-You have now successfully registered your beacons with Google. If you ever add new beacons into your proximity app, please revisit this page and click 'Resync'
+You have now successfully registered your beacons with Google. If you ever add new beacons into your proximity app, please revisit the integration page and click 'Resync'
