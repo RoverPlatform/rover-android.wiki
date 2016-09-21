@@ -20,3 +20,7 @@ In order to configure your Rover application for FCM, you must first obtain a Se
 ![](https://images-rover-io.imgix.net/wiki/fcm-5.jpg)
 3. Paste the Server Key you copied from Firebase and hit Save.
 ![](https://images-rover-io.imgix.net/wiki/fcm-6.jpg)
+4. You must also integrate FCM into your Android application. To do this, return to the FCM console and select the project you previously created. Click 'Add Another App'
+![](https://www.rover.io/wiki/fcm6.jpg)
+5. Select 'Android' as the platform and then follow the steps Google provides for completing the integration
+![](https://www.rover.io/wiki/fcm5.jpg)
