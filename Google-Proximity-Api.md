@@ -29,3 +29,10 @@ In order for Rover to register your beacons you must have a Google project to re
 ![](https://www.rover.io/assets/img/wiki/proximity-google.jpg)
 
 You have now successfully registered your beacons with Google. If you ever add new beacons into your proximity app, please revisit the integration page and click 'Resync'
+
+# Adding the Google Nearby API to your app
+
+The final step will set up the Google Nearby API in your app so it can detect beacons. Google provides a [comprehensive guide here](https://developers.google.com/nearby/messages/android/get-started)
+
+**Important:** 
+When getting your Nearby API key as outlined in the walkthrough above, you must select the same project you registered the beacons to in the first part of this guide. Otherwise your app will not be monitoring for the correct beacons.
