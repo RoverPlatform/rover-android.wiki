@@ -1,10 +1,10 @@
 Adding universal links to your android app requires a 2 step process:
 - Add configuration to your AndroidManifest file
-- Add the configuration keys to your account on https://app.rover.io
+- Add the configuration keys to your account on https://app.rover.io/settings/android
 
 
 ## Step 1
-In your AndroidManifest add the following. Make sure to replace `your-subdomain` with the one you configured through the CMS
+In your AndroidManifest add the following. Make sure to replace `your-subdomain` with the one you configured through the CMS.
 ```xml
 <activity android:name="io.rover.ExperienceActivity">
     <intent-filter android:autoVerify="true">
@@ -26,7 +26,7 @@ A few things are required before adding them to the CMS:
 $ keytool -list -v -keystore my-release-key.keystore
 ```
 
-Where `my-release-key` is the key used to sign your app. If you are debugging, Android Studio generates a debug key which can usually be found at `$HOME/.android/debug.keystore`
+Where `my-release-key` is the key used to sign your app. If you are debugging, Android Studio generates a debug key which can usually be found at `$HOME/.android/debug.keystore`.
 
 An example output after running the keytool command. Copy the SHA256 code!
 ```
@@ -42,10 +42,10 @@ Certificate fingerprints:
 
 ```
 
-Now head over to https://app.rover.io/settings/android and add the package name and the SHA256 code
+Now head over to https://app.rover.io/settings/android and add the package name and the SHA256 code.
 
 
 
 ###Verifying
 
-To verify everything is working go to https://app.rover.io/experiences/list/published, click an experience and then grab the short url by clicking the link icon in the top right. Email or SMS the android device you are using to test. Once you click the link you should be asked to either open your app or chrome. Select your app and verify the experience displays correctly 
+To verify everything is working go to https://app.rover.io/experiences/list/published, click an experience and then grab the url by clicking the link icon in the top right. Email or SMS the Android device you are using to test. Once you click the link you should be asked to either open your app or Chrome. Select your app and verify the experience displays correctly.
