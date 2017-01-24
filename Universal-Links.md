@@ -1,4 +1,4 @@
-Adding universal links to your android app requires a 2 step process
+Adding universal links to your android app requires a 2 step process:
 - Add configuration to your AndroidManifest file
 - Add the configuration keys to your account on https://app.rover.io
 
@@ -18,7 +18,7 @@ In your AndroidManifest add the following. Make sure to replace `your-subdomain`
 
 ## Step 2
 
-A few things are required before adding them to the CMS
+A few things are required before adding them to the CMS:
 - **package_name**: The package name declared in the app's manifest.
 - **sha256_cert_fingerprints**: The SHA256 fingerprints of your app’s signing certificate. You can use the following command to generate the fingerprint via the Java keytool:
 
@@ -26,7 +26,7 @@ A few things are required before adding them to the CMS
 $ keytool -list -v -keystore my-release-key.keystore
 ```
 
-Where `my-release-key` is the key used to sign your app. If you are debugging Android Studio generates a debug key which can usually be found at `$HOME/.android/debug.keystore`
+Where `my-release-key` is the key used to sign your app. If you are debugging, Android Studio generates a debug key which can usually be found at `$HOME/.android/debug.keystore`
 
 An example output after running the keytool command. Copy the SHA256 code!
 ```
