@@ -11,7 +11,7 @@ In your AndroidManifest add the following. Make sure to replace `your-subdomain`
         <action android:name="android.intent.action.VIEW"/>
         <category android:name="android.intent.category.DEFAULT"/>
         <category android:name="android.intent.category.BROWSABLE"/>
-        <data android:scheme="https" android:host="your-subdomain.rvr.co" />
+        <data android:scheme="https" android:host="your-subdomain.rover.io" />
     </intent-filter>
 </activity>
 ```
