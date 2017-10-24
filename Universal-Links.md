@@ -46,6 +46,6 @@ Now head over to https://app.rover.io/settings/android and add the package name 
 
 
 
-###Verifying
+### Verifying
 
 To verify everything is working go to https://app.rover.io/experiences/list/published, click an experience and then grab the url by clicking the link icon in the top right. Email or SMS the Android device you are using to test. Once you click the link you should be asked to either open your app or Chrome. Select your app and verify the experience displays correctly.
